@@ -1,0 +1,24 @@
+# Claude Code internal
+.claude/
+
+# Node
+node_modules/
+**/node_modules/
+
+# Variables de entorno (credenciales)
+.env
+.env.local
+.env.production
+**/.env
+**/.env.local
+**/.env.production
+
+# Uploads generados
+backend/uploads/
+
+# Logs
+*.log
+
+# Build outputs
+frontend/dist/
+frontend/build/
